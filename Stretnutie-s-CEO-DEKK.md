@@ -15,7 +15,7 @@ možnosti prípadných kontaktov.
 
 Úlohy do budúceho meetingu:
 
-Marek - 
-Zuzka - 
-Richi - 
+Marek - .
+Zuzka - .
+Richi - .
 Vlado - prvotný návrh
