@@ -1,1 +1,1 @@
-Welcome to the dekk wiki! Here, you can find all the meetings logs.
+Welcome to the dekk wiki! You can find all the meeting logs here.
